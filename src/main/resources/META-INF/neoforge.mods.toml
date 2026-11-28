@@ -1,0 +1,76 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="mca_n_immersive_melodies_compat"
+version="1.0.0-beta"
+displayName="MCA 'n' Immersive Melodies Compat"
+displayURL="https://mcreator.net"
+logoFile="logo.png"
+credits="https://modrinth.com/user/Luke100000"
+authors="JN"
+description="Let your MCA: Reborn villagers form a band and bring immersive music to your Minecraft world."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.190,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="immersive_melodies"
+    type="required"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="mca"
+    type="required"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="immersive_melodies"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="mca"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="immersive_melodies"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.mca_n_immersive_melodies_compat]]
+    modId="mca"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

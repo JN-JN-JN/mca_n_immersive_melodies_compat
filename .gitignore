@@ -1,0 +1,11 @@
+# Local development and build output
+/.eclipse/
+/.gradle/
+/.mcreator/
+/.vscode/
+/bin/
+/build/
+/run/
+
+# Local dependency source excerpts
+/net/

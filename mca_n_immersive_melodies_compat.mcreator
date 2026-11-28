@@ -1,0 +1,62 @@
+{
+  "mod_elements": [
+    {
+      "name": "AcceptInstruments",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "accept_instruments",
+      "metadata": {
+        "files": [
+          "src/main/java/mca_n_immersive_melodies_compat/AcceptInstruments.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/mca_n_immersive_melodies_compat/McaNImmersiveMelodiesCompatMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "mca_n_immersive_melodies_compat",
+    "modName": "MCA \u0027n\u0027 Immersive Melodies Compat",
+    "version": "1.0.0-beta",
+    "description": "Let your MCA: Reborn villagers form a band and bring immersive music to your Minecraft world.",
+    "author": "JN",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "logo",
+    "requiredMods": [
+      "immersive_melodies",
+      "mca"
+    ],
+    "dependencies": [
+      "immersive_melodies",
+      "mca"
+    ],
+    "dependants": [
+      "immersive_melodies",
+      "mca"
+    ],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "https://modrinth.com/user/Luke100000",
+    "modElementsPackage": "mca_n_immersive_melodies_compat"
+  },
+  "mcreatorVersion": 202600114619
+}
